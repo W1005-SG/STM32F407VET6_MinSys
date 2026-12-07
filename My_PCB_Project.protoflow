@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "documentType": "protoflow_project",
+  "name": "My_PCB_Project",
+  "projectFile": "My_PCB_Project.kicad_pro"
+}
